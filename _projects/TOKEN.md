@@ -68,7 +68,7 @@ Whether you are a data science student, an engineer, an Arts and Humanities majo
 
 Here are a few areas of interest or majors for reference:
 
-- Digital Humanities
+- Digital Studies
 - Experience Architecture
 - Artificial Intelligence
 - Data Science
