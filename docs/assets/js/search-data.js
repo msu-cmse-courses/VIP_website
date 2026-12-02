@@ -61,7 +61,7 @@ ninja.data = [{
               window.location.href = "/VIP_website/FIL/";
             },},{id: "projects-icer",
           title: 'ICER',
-          description: "Institute for Cyber-Enabled Research   Led by Craig Grosch",
+          description: "Investigating sustainable, high-performance computing   Led by Craig Grosch",
           section: "Projects",handler: () => {
               window.location.href = "/VIP_website/icer/";
             },},{id: "projects-icsas",
