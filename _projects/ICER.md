@@ -2,7 +2,7 @@
 layout: page
 title: "ICER"
 permalink: /icer/
-description: "Institute for Cyber-Enabled Research <br> <br> Led by Craig Grosch"
+description: "Investigating sustainable, high-performance computing <br> <br> Led by Craig Grosch"
 img: assets/img/icer.png
 importance: 2
 applications: True
